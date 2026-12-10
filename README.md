@@ -1,4 +1,4 @@
-# Copilot adapter
+# vimwok-copilot
 
 Explicit controls and suggestion keys for the Copilot provider.
 
